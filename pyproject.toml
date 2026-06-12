@@ -1,0 +1,9 @@
+[project]
+name = "ddpm-mnist"
+version = "0.1.0"
+description = "DDPM on MNIST from scratch (no diffusion libraries)"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.0",
+    "torchvision",
+]
